@@ -1,8 +1,3 @@
-The year is made up of a series of small and large targets. No enchantment or rule is involved. Just curiosity to learn and consistency to cement the first.
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/97dc97ac-46b3-4eb8-bf72-faae8b32264f" alt="Alborz Nazari 2026 Achievements" width="100%" />
+  <img src="https://github.com/user-attachments/assets/077da4c1-7f97-4ea8-9e63-8a8d5cdec999" alt="Alborz Nazari 2026 Achievements" width="740" />
 </p>
-
-
-
